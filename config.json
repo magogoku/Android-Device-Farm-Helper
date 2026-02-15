@@ -1,0 +1,24 @@
+{
+  "nodeName": "NODE 1",
+  "checkInterval": "1",
+  "appiumPort": "",
+  "appiumPath": "",
+  "nodeNumber": "1",
+  "expectedDevices": [{
+    "ip": "4442",
+    "sn": "222",
+    "id": "333",
+    "udid": "111"
+  }],
+  "telegramChatId": "",
+  "adbPath": "",
+  "telegramToken": "",
+  "lastUpdateId": 0,
+  "notifiedMissingDevices": [],
+  "androidSdkPath": "",
+  "confirmationDelay": "5",
+  "targetDevice": "",
+  "appiumCommand": "",
+  "appiumFarmUrl": "",
+  "allDevices": []
+}

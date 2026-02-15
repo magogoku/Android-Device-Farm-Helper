@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="adb_checker:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/adb_checker_jar</output-path>
+    <root id="archive" name="adb_checker.jar">
+      <element id="module-output" name="adb_checker" />
+    </root>
+  </artifact>
+</component>

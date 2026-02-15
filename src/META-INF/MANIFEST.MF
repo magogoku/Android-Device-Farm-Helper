@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Main-Class: ADBChecker
+Class-Path: lib/json-20231013.jar
+
